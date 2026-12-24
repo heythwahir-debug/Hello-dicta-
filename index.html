@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dicta website</title>
+<meta name="claude:search" content="Website for Dicta, a social media handling company. A full-screen logo opening zooms through the letter d into moving fluted glass. Visitors open posts in a sample content calendar, scroll stacked service cards and a chat-style process, and write an enquiry. Deep green, cream and coral. Also: agency landing page, marketing site, homepage.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Dicta handles your social media: video production, camera shoots, posters, editing, Meta ads, websites, influencer videos and AI work.">
+<meta name="theme-color" content="#0B3B2E">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=League+Spartan:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")</script>
+</head>
+<body>
+
+<div class="opening" id="opening" aria-hidden="true"><canvas id="unfold"></canvas><button type="button" id="skip" tabindex="-1">Skip</button></div>
+
+<!-- DRAFT NOTE: delete this line when the contact details are in -->
+<p class="draft">Draft site. The sample month and chat are examples, and contact details are still to be added.</p>
+
+<div class="stage">
+<header class="hero" id="top">
+  <canvas id="glass" aria-hidden="true"></canvas>
+  <nav aria-label="Main">
+    <a class="mark" href="#top" aria-label="Dicta, back to top"><svg viewBox="0 -640 380 640"><use href="#d"/></svg></a>
+    <div class="links">
+      <a href="#month">Sample month</a><a href="#services">Services</a><a href="#process">How it works</a>
+    </div>
+    <a class="btn small" href="#contact">Talk to us</a>
+  </nav>
+  <div class="intro">
+    <div class="logo" id="logo">
+      <svg viewBox="0 -640 1550 640" role="img" aria-label="Dicta" data-letters><use href="#word"/></svg>
+    </div>
+    <div class="say">
+      <h1>We handle your social media</h1>
+      <p>Videos, posters, posts and ads, planned, made and run for you, so you can get on with your business.</p>
+      <p class="act"><a class="btn" href="#contact">Talk to us</a><a class="more" href="#month">See a sample month</a></p>
+    </div>
+  </div>
+</header>
+<div class="ticker" aria-hidden="true"><div id="ticker"><span>Shoot</span><span>Edit</span><span>Design</span><span>Post</span><span>Advertise</span><span>Build</span></div></div>
+</div>
+
+<main>
+<section class="month" id="month">
+  <div class="head">
+    <h2>This is what a month looks like</h2>
+    <p>A sample plan for a small café. Pick any day to open the post.</p>
+  </div>
+  <div class="plan">
+    <div>
+      <div class="kinds" id="kinds" role="group" aria-label="Show one kind of post"></div>
+      <div class="days" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+      <div class="cal" id="cal"></div>
+    </div>
+    <article class="post" id="post" aria-live="polite"></article>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2>What we do</h2>
+  <ul class="stack">
+    <li class="mid"><div class="txt"><h3>Video production</h3><div><p>From the first idea to the finished film: script, filming, edit and sound.</p></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="reel"></svg></li>
+    <li class="cream"><div class="txt"><h3>Posters, thumbnails and editing</h3><div><p>Designs that stop the scroll and videos cut to keep people watching.</p><span class="apps"><b>Photoshop</b><b>Premiere Pro</b><b>After Effects</b><b>Blender</b></span></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="design"></svg></li>
+    <li class="coral"><div class="txt"><h3>Social media handling</h3><div><p>A monthly calendar, posts and replies. You see every post before it goes live.</p></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="plan"></svg></li>
+    <li class="mint"><div class="txt"><h3>Meta advertising</h3><div><p>Campaigns on Instagram and Facebook, with a budget you set.</p></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="ads"></svg></li>
+    <li class="cream"><div class="txt"><h3>Camera shoots</h3><div><p>We bring the camera to your shop, product or event and film what you need.</p></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="camera"></svg></li>
+    <li class="mid"><div class="txt"><h3>Websites</h3><div><p>A site in your brand that works on every screen and is easy to contact you from.</p></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="web"></svg></li>
+    <li class="coral"><div class="txt"><h3>Influencer videos</h3><div><p>Videos with creators, made to feel at home in the feed.</p></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="fans"></svg></li>
+    <li class="mint"><div class="txt"><h3>AI work</h3><div><p>Images, video and ideas made with artificial intelligence, finished by people.</p></div></div><svg viewBox="0 0 400 400" aria-hidden="true" data-art="ai"></svg></li>
+  </ul>
+</section>
+
+<section class="process" id="process">
+  <div class="pic"><img src="img/phone.jpg" width="1600" height="1265" alt="A person in a suit holding a phone at their side, with the Dicta icon on the screen" loading="lazy"></div>
+  <div class="talk">
+    <h2>You send a few messages. We do the rest.</h2>
+    <p class="note">An example month, in chat.</p>
+    <ol>
+      <li><h3>Tell us what’s coming up</h3>
+        <p class="b you">New menu starts on the 12th. And we’re closed on the 20th.</p>
+        <p class="b us">Got it. We’ll build the month around the menu.</p></li>
+      <li><h3>Approve the plan</h3>
+        <p class="b us">Your calendar is ready. 16 posts, all written and designed.</p>
+        <p class="b you">Love it. Can Friday’s post go out in the evening?</p>
+        <p class="b us">Moved to 6 pm.</p></li>
+      <li><h3>We post and reply</h3>
+        <p class="b us">Someone wants a table for 14 on Saturday. Shall we say yes?</p>
+        <p class="b you">Yes please!</p></li>
+      <li><h3>See what worked</h3>
+        <p class="b us">Your report is in. The kitchen Reel did best, so we’re planning two more.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="env"><img src="img/envelope.jpg" width="1600" height="1265" alt="A hand holding up a green envelope with the Dicta logo" loading="lazy"></div>
+  <div class="write">
+    <h2>Tell us about your business</h2>
+    <form id="form">
+      <label for="f-name">Your name<input id="f-name" autocomplete="name" required></label>
+      <label for="f-biz">Business<input id="f-biz" autocomplete="organization" required></label>
+      <label class="wide" for="f-need">What do you need?
+        <select id="f-need"><option>Social media handling</option><option>Video production</option><option>Posters, thumbnails and editing</option><option>Meta advertising</option><option>Camera shoot</option><option>Website</option><option>Influencer video</option><option>AI work</option><option>Not sure yet</option></select></label>
+      <label class="wide" for="f-msg">Anything else<textarea id="f-msg" rows="3" placeholder="Your Instagram name, your goals, when you’d like to start"></textarea></label>
+      <button class="btn dark" id="f-send">Send message</button>
+      <p id="f-status" role="status"></p>
+    </form>
+    <dl id="ways"></dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot">
+    <p>Dicta. Social media, handled.</p>
+    <div class="links"><a href="#month">Sample month</a><a href="#services">Services</a><a href="#process">How it works</a><a href="#top">Back to top</a></div>
+  </div>
+  <svg class="big" viewBox="0 -640 1550 560" aria-hidden="true" data-letters><use href="#word"/></svg>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="d"><path fill="#F4F1E6" d="M190 -380C215.48 -380 239.79 -374.98 262 -365.88V-522C262 -587.17 314.83 -640 380 -640V0H190C85.06 0 0 -85.06 0 -190C0 -294.94 85.06 -380 190 -380Z"/><circle cx="190" cy="-190" r="72" fill="#FF8A5C"/></g>
+  <g id="word"><path fill="#F4F1E6" fill-rule="evenodd" d="M190 -380C215.48 -380 239.79 -374.98 262 -365.88V-522C262 -587.17 314.83 -640 380 -640V0H190C85.06 0 0 -85.06 0 -190C0 -294.94 85.06 -380 190 -380ZM1360 -380H1550V0H1360C1255.06 0 1170 -85.06 1170 -190C1170 -294.94 1255.06 -380 1360 -380ZM910 -540H1028V-380H1146V-262H1028V-190C1028 -150.23 1060.23 -118 1100 -118H1146V0H1100C995.06 0 910 -85.06 910 -190ZM740 -380C802.16 -380 857.35 -350.15 892.01 -304.01L797.6 -233.2C784.47 -250.69 763.56 -262 740 -262C700.23 -262 668 -229.77 668 -190C668 -150.23 700.23 -118 740 -118C763.56 -118 784.47 -129.31 797.6 -146.8L892.01 -75.99C857.35 -29.85 802.16 0 740 0C635.06 0 550 -85.06 550 -190C550 -294.94 635.06 -380 740 -380ZM406 -380H524V0H406ZM1360 -262C1320.23 -262 1288 -229.77 1288 -190C1288 -150.23 1320.23 -118 1360 -118C1399.77 -118 1432 -150.23 1432 -190C1432 -229.77 1399.77 -262 1360 -262ZM190 -262C150.23 -262 118 -229.77 118 -190C118 -150.23 150.23 -118 190 -118C229.77 -118 262 -150.23 262 -190C262 -229.77 229.77 -262 190 -262Z"/><path fill="#FF8A5C" d="M465 -640C501.45 -640 531 -610.45 531 -574C531 -537.55 501.45 -508 465 -508H399V-574C399 -610.45 428.55 -640 465 -640Z"/></g>
+</defs></svg>
+
+<script src="main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
